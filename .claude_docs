@@ -1,0 +1,27 @@
+# Project Overview
+This is a Next.js/React application integrating with Contentstack CMS and Lytics analytics.
+
+## Tech Stack
+- Next.js 14+ (App Router)
+- React 18+
+- TypeScript
+- Contentstack CMS
+- Lytics Analytics
+- Tailwind CSS
+
+## Key Integrations
+- Contentstack: Content management and delivery
+- Lytics: User analytics and personalization
+- Both APIs require proper authentication and rate limiting
+
+## Architecture Patterns
+- Server-side rendering with ISR for content
+- Client-side analytics tracking
+- Environment-based configuration
+- Error boundaries for API failures
+
+## Common Tasks
+- Fetching content from Contentstack
+- Implementing Lytics tracking
+- Content preview functionality
+- SEO optimization with Next.js

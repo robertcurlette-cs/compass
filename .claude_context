@@ -1,0 +1,17 @@
+# Development preferences and patterns
+framework: nextjs
+language: typescript
+styling: tailwind
+apis:
+  - contentstack
+  - lytics
+patterns:
+  - server_components_first
+  - client_components_for_interactivity
+  - proper_error_handling
+  - typescript_strict_mode
+coding_style:
+  - functional_components
+  - custom_hooks_for_logic
+  - proper_typescript_types
+  - async_await_over_promises
